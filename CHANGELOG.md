@@ -5,6 +5,10 @@ documented here. This project adheres to [Semantic Versioning](https://semver.or
 
 ## [Unreleased]
 
+## [1.3.1] — 2026-11-28
+
+Fixed: the 1.3.0 npm package was missing its built files. Same code as 1.3.0.
+
 ## [1.3.0] — 2026-11-27
 
 Changed: trace ids the SDK creates are now the 32-character standard form
